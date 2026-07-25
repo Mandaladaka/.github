@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mandaladaka/mandaladaka-docs/main/assets/brand/logo-horizontal.png" alt="Mandaladaka" width="520">
+  <img src="https://raw.githubusercontent.com/Mandaladaka/mandaladaka-docs/main/brand/logo-horizontal.png" alt="Mandaladaka" width="520">
 </p>
 
 <p align="center">
